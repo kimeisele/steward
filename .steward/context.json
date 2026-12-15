@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "timestamp": 1797324452.5584571,
+  "timestamp": 1797325462.5855675,
   "project": {
     "name": "steward",
     "path": "/home/runner/work/steward/steward"
   },
   "senses": {
-    "prompt_summary": "\n\n## Environment Perception\nGit: main, 10 dirty, ci=, 3 open PRs\nProject: python\nCode: 200 files, 701 cls, 704 fn, 10 low-cohesion cls (worst: AutonomyEngine LCOM4=6)\nTests: pytest, 100 files, last=unknown\nHealth: 233 source files, 4 smells (4 large, 0 stale)",
+    "prompt_summary": "\n\n## Environment Perception\nGit: main, 10 dirty, ci=, 3 open PRs\nProject: python\nCode: 200 files, 735 cls, 669 fn, 10 low-cohesion cls (worst: AutonomyEngine LCOM4=6)\nTests: pytest, 100 files, last=unknown\nHealth: 233 source files, 4 smells (4 large, 0 stale)",
     "total_pain": 0.0,
     "detail": {
       "srotra": {
@@ -37,11 +37,11 @@
     }
   },
   "health": {
-    "value": 0.82,
+    "value": 0.816,
     "guna": "sattva",
     "provider_health": 1.0,
-    "error_pressure": 0.697,
-    "context_pressure": 1.0
+    "error_pressure": 0.696,
+    "context_pressure": 0.971
   },
   "gaps": {
     "active": [],
@@ -59,7 +59,7 @@
         "task": "[autonomous] HEALTH_CHECK",
         "outcome": "clean",
         "summary": "Deterministic HEALTH_CHECK: no issues",
-        "timestamp": "2026-12-15T08:46:56.898990+00:00",
+        "timestamp": "2026-12-15T09:01:40.167163+00:00",
         "tokens": 0,
         "rounds": 0,
         "errors": 0,
@@ -70,7 +70,7 @@
         "task": "[autonomous] FEDERATION_HEALTH",
         "outcome": "clean",
         "summary": "Deterministic FEDERATION_HEALTH: no issues",
-        "timestamp": "2026-12-15T08:46:57.308473+00:00",
+        "timestamp": "2026-12-15T09:01:41.150611+00:00",
         "tokens": 0,
         "rounds": 0,
         "errors": 0,
@@ -79,20 +79,9 @@
       },
       {
         "task": "[autonomous] CROSS_REPO_DIAGNOSTIC",
-        "outcome": "clean",
-        "summary": "Deterministic CROSS_REPO_DIAGNOSTIC: no issues",
-        "timestamp": "2026-12-15T08:47:19.403529+00:00",
-        "tokens": 0,
-        "rounds": 0,
-        "errors": 0,
-        "files_written": [],
-        "buddhi_action": ""
-      },
-      {
-        "task": "[autonomous] HEALTH_CHECK",
-        "outcome": "clean",
-        "summary": "Deterministic HEALTH_CHECK: no issues",
-        "timestamp": "2026-12-15T08:47:24.398229+00:00",
+        "outcome": "problem_found",
+        "summary": "Deterministic CROSS_REPO_DIAGNOSTIC: problem detected",
+        "timestamp": "2026-12-15T09:02:03.247031+00:00",
         "tokens": 0,
         "rounds": 0,
         "errors": 0,
@@ -101,73 +90,90 @@
       },
       {
         "task": "[autonomous] FEDERATION_HEALTH",
-        "outcome": "clean",
-        "summary": "Deterministic FEDERATION_HEALTH: no issues",
-        "timestamp": "2026-12-15T08:47:32.551998+00:00",
+        "outcome": "problem_found",
+        "summary": "Deterministic FEDERATION_HEALTH: problem detected",
+        "timestamp": "2026-12-15T09:02:15.194161+00:00",
         "tokens": 0,
         "rounds": 0,
         "errors": 0,
         "files_written": [],
         "buddhi_action": ""
+      },
+      {
+        "task": "Degraded peers requiring diagnostic: ag_d62ab2766750b46f (status=dead, trust=0.20). Run diagnostic sense on their repos to identify issues.",
+        "outcome": "error",
+        "summary": "debug: 3 rounds, 2 tools",
+        "timestamp": "2026-12-15T09:04:10.150836+00:00",
+        "tokens": 2532,
+        "rounds": 3,
+        "errors": 2,
+        "files_written": [],
+        "buddhi_action": "debug"
       }
     ],
     "stats": {
       "total_sessions": 50,
       "success_rate": 0.02,
-      "total_tokens": 10650,
-      "total_tool_calls": 5,
-      "avg_tokens_per_session": 213
+      "total_tokens": 13182,
+      "total_tool_calls": 7,
+      "avg_tokens_per_session": 263
     },
-    "prompt_summary": "Previous sessions in this project:\n  [2026-12-15] clean: [autonomous] HEALTH_CHECK (0 tokens, 0 rounds, files: none)\n  [2026-12-15] clean: [autonomous] FEDERATION_HEALTH (0 tokens, 0 rounds, files: none)"
+    "prompt_summary": "Previous sessions in this project:\n  [2026-12-15] problem_found: [autonomous] FEDERATION_HEALTH (0 tokens, 0 rounds, files: none)\n  [2026-12-15] error: Degraded peers requiring diagnostic: ag_d62ab2766750b46f (status=dead, trust=0.2 (2532 tokens, 3 rounds, files: none)"
   },
   "tasks": {
     "pending": [
       {
-        "id": "ac4f2390-4153-40f1-b663-801957654131",
+        "id": "b8d28b94-322a-472c-b85b-2ca6700696fc",
         "title": "[HEALTH_CHECK] Quick Health Check",
         "priority": 70,
         "status": "COMPLETED"
       },
       {
-        "id": "dc010c2b-aa05-49fc-9a63-fa2f48cdc4f3",
+        "id": "b1f616b8-a347-47a7-a4d7-0a2dd4da5f71",
         "title": "[FEDERATION_HEALTH] Federation Health Check",
         "priority": 90,
         "status": "COMPLETED"
       },
       {
-        "id": "060d4bcd-322a-47e8-bd69-53a78836695f",
+        "id": "010a9011-599e-4144-93b3-52d6a8e8e842",
         "title": "[HEAL_REPO] Heal Federation Repos",
         "priority": 90,
         "status": "COMPLETED"
       },
       {
-        "id": "9c030601-af94-4d12-b4c1-f40c999deaf8",
+        "id": "a604447b-e375-4ac8-b39d-accd4efc80f6",
         "title": "[CROSS_REPO_DIAGNOSTIC] Cross-Repo Diagnostic",
         "priority": 70,
         "status": "COMPLETED"
       },
       {
-        "id": "aa9f6f1d-aae9-4f4c-9143-9a62e2e77515",
+        "id": "d4149816-3119-42ad-80a4-d8432cfff3d1",
+        "title": "[HEAL_REPO] Peer ag_d62ab2766750b46f \u2014 Kirtan escalation",
+        "priority": 90,
+        "status": "COMPLETED"
+      },
+      {
+        "id": "e767a276-667e-4865-9239-1cb60132490d",
         "title": "[HEALTH_CHECK] Quick Health Check",
-        "priority": 70,
-        "status": "COMPLETED"
-      },
-      {
-        "id": "4dc6451f-c7da-4492-ae85-1ceeef568138",
-        "title": "[FEDERATION_HEALTH] Federation Health Check",
-        "priority": 70,
-        "status": "COMPLETED"
-      },
-      {
-        "id": "8f6230f4-ba25-49ae-be29-aac9eedb37ab",
-        "title": "[HEAL_REPO] Heal Federation Repos",
         "priority": 70,
         "status": "PENDING"
       },
       {
-        "id": "350129e5-3194-4d32-977c-5b6331ab47f6",
+        "id": "fb45ecde-6500-4fb5-bfd8-8eff57d7aa6a",
+        "title": "[FEDERATION_HEALTH] Federation Health Check",
+        "priority": 90,
+        "status": "COMPLETED"
+      },
+      {
+        "id": "160c79b9-78ff-45aa-8aa2-75df6dc8adb9",
+        "title": "[HEAL_REPO] Heal Federation Repos",
+        "priority": 90,
+        "status": "PENDING"
+      },
+      {
+        "id": "d6154142-b17f-429a-9081-9c30b50885f8",
         "title": "[CROSS_REPO_DIAGNOSTIC] Cross-Repo Diagnostic",
-        "priority": 70,
+        "priority": 90,
         "status": "PENDING"
       }
     ]
@@ -175,12 +181,13 @@
   "federation": {
     "total_peers": 165,
     "by_status": {
-      "alive": 18,
-      "evicted": 147
+      "alive": 17,
+      "evicted": 147,
+      "dead": 1
     },
-    "avg_trust": 0.24090909090909154,
-    "total_reaps": 128307,
-    "total_evictions": 10868,
+    "avg_trust": 0.23606060606060672,
+    "total_reaps": 128313,
+    "total_evictions": 10869,
     "lease_ttl_s": 900.0,
     "trust_decay": 0.2,
     "peers": [
@@ -352,18 +359,12 @@
         "status": "alive",
         "trust": 1.0,
         "capabilities": []
-      },
-      {
-        "agent_id": "ag_36be0b182bdcb645",
-        "status": "alive",
-        "trust": 0.5,
-        "capabilities": []
       }
     ],
     "marketplace": {
       "active_claims": 0,
       "unique_agents": 0,
-      "total_grants": 9046,
+      "total_grants": 9048,
       "total_contests": 0,
       "total_evictions": 13,
       "default_ttl_s": 600.0
@@ -394,15 +395,15 @@
   },
   "campaign": {
     "campaign_id": "federation-stewardship",
-    "all_met": true,
+    "all_met": false,
     "signals": [
       {
         "kind": "federation_healthy",
-        "met": true,
+        "met": false,
         "actual": {
-          "alive": 18,
+          "alive": 17,
           "suspect": 0,
-          "dead": 0
+          "dead": 1
         }
       },
       {
@@ -418,10 +419,12 @@
       {
         "kind": "active_missions_at_most",
         "met": true,
-        "actual": 2
+        "actual": 3
       }
     ],
-    "failing": []
+    "failing": [
+      "federation_healthy"
+    ]
   },
   "cetana": {
     "alive": true,
@@ -429,7 +432,7 @@
     "frequency_hz": 0.12305920399999996,
     "phase": "DHARMA",
     "consecutive_anomalies": 0,
-    "last_health": 0.8203810823374793,
+    "last_health": 0.8157869772257184,
     "last_guna": "sattva"
   },
   "issues": [
