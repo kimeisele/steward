@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": 1798430581.3731298,
+  "timestamp": 1798431626.8612971,
   "project": {
     "name": "steward",
     "path": "/home/runner/work/steward/steward"
@@ -37,11 +37,11 @@
     }
   },
   "health": {
-    "value": 0.811,
+    "value": 0.81,
     "guna": "sattva",
     "provider_health": 1.0,
     "error_pressure": 0.669,
-    "context_pressure": 1.0
+    "context_pressure": 0.993
   },
   "gaps": {
     "active": [],
@@ -59,7 +59,7 @@
         "task": "[autonomous] HEALTH_CHECK",
         "outcome": "clean",
         "summary": "Deterministic HEALTH_CHECK: no issues",
-        "timestamp": "2026-12-28T04:02:23.114484+00:00",
+        "timestamp": "2026-12-28T04:17:11.289625+00:00",
         "tokens": 0,
         "rounds": 0,
         "errors": 0,
@@ -70,7 +70,7 @@
         "task": "[autonomous] FEDERATION_HEALTH",
         "outcome": "clean",
         "summary": "Deterministic FEDERATION_HEALTH: no issues",
-        "timestamp": "2026-12-28T04:02:25.055858+00:00",
+        "timestamp": "2026-12-28T04:17:11.735775+00:00",
         "tokens": 0,
         "rounds": 0,
         "errors": 0,
@@ -79,9 +79,9 @@
       },
       {
         "task": "[autonomous] CROSS_REPO_DIAGNOSTIC",
-        "outcome": "clean",
-        "summary": "Deterministic CROSS_REPO_DIAGNOSTIC: no issues",
-        "timestamp": "2026-12-28T04:02:47.183519+00:00",
+        "outcome": "problem_found",
+        "summary": "Deterministic CROSS_REPO_DIAGNOSTIC: problem detected",
+        "timestamp": "2026-12-28T04:17:40.211212+00:00",
         "tokens": 0,
         "rounds": 0,
         "errors": 0,
@@ -92,7 +92,7 @@
         "task": "[autonomous] HEALTH_CHECK",
         "outcome": "clean",
         "summary": "Deterministic HEALTH_CHECK: no issues",
-        "timestamp": "2026-12-28T04:02:50.768468+00:00",
+        "timestamp": "2026-12-28T04:20:04.698907+00:00",
         "tokens": 0,
         "rounds": 0,
         "errors": 0,
@@ -103,7 +103,7 @@
         "task": "[autonomous] FEDERATION_HEALTH",
         "outcome": "clean",
         "summary": "Deterministic FEDERATION_HEALTH: no issues",
-        "timestamp": "2026-12-28T04:03:01.362693+00:00",
+        "timestamp": "2026-12-28T04:20:11.948583+00:00",
         "tokens": 0,
         "rounds": 0,
         "errors": 0,
@@ -123,49 +123,55 @@
   "tasks": {
     "pending": [
       {
-        "id": "8f83a748-0136-4e2b-b5de-eae8fd4e4f21",
+        "id": "2bea46c5-a93c-4620-9c17-b51b2dedaf7a",
         "title": "[HEALTH_CHECK] Quick Health Check",
         "priority": 70,
         "status": "COMPLETED"
       },
       {
-        "id": "5eaa53f2-a5e2-4d45-81c1-9e9da02f86d8",
+        "id": "77e16104-e78e-4d2b-bf7b-27f11a6b4f30",
         "title": "[FEDERATION_HEALTH] Federation Health Check",
         "priority": 90,
         "status": "COMPLETED"
       },
       {
-        "id": "3661b531-200a-4680-91a3-cbc6373ca879",
+        "id": "720db346-3732-4a35-8d36-5da27b50b09c",
         "title": "[HEAL_REPO] Heal Federation Repos",
         "priority": 90,
         "status": "COMPLETED"
       },
       {
-        "id": "2201da4c-7acb-4927-9a59-3de53420d7e4",
+        "id": "dc3ab2aa-6c08-4157-ad5a-b25a04722b3b",
         "title": "[CROSS_REPO_DIAGNOSTIC] Cross-Repo Diagnostic",
         "priority": 70,
         "status": "COMPLETED"
       },
       {
-        "id": "192c4bc5-6f32-4c76-bdb6-1c9c9bdd2b55",
+        "id": "6e7d46ed-d2ec-41db-8ef9-8617bcc42caf",
+        "title": "[HEAL_REPO] Peer ag_d62ab2766750b46f \u2014 Kirtan escalation",
+        "priority": 90,
+        "status": "COMPLETED"
+      },
+      {
+        "id": "be1a4999-b7b2-492e-9ac2-69afbbfb0cd4",
         "title": "[HEALTH_CHECK] Quick Health Check",
         "priority": 70,
         "status": "COMPLETED"
       },
       {
-        "id": "df0dda62-f194-4505-9afd-c1a8300e4c22",
+        "id": "1eeeab25-7413-43c2-9f0f-316bdfa6123a",
         "title": "[FEDERATION_HEALTH] Federation Health Check",
-        "priority": 70,
+        "priority": 90,
         "status": "COMPLETED"
       },
       {
-        "id": "42bd0caa-b3c0-4641-9f26-4d6249795ddf",
+        "id": "8274e797-76fc-49a1-aab5-2cf6f0ac1f52",
         "title": "[HEAL_REPO] Heal Federation Repos",
-        "priority": 70,
-        "status": "PENDING"
+        "priority": 90,
+        "status": "COMPLETED"
       },
       {
-        "id": "2051857a-f2f5-422f-9526-5adf2f3781e3",
+        "id": "606e366a-22f9-4e60-8649-c32bf6e065dd",
         "title": "[CROSS_REPO_DIAGNOSTIC] Cross-Repo Diagnostic",
         "priority": 70,
         "status": "PENDING"
@@ -175,12 +181,12 @@
   "federation": {
     "total_peers": 165,
     "by_status": {
-      "alive": 17,
-      "evicted": 148
+      "alive": 18,
+      "evicted": 147
     },
-    "avg_trust": 0.2372727272727279,
-    "total_reaps": 138319,
-    "total_evictions": 11451,
+    "avg_trust": 0.23909090909090971,
+    "total_reaps": 138329,
+    "total_evictions": 11452,
     "lease_ttl_s": 900.0,
     "trust_decay": 0.2,
     "peers": [
@@ -352,22 +358,36 @@
         "status": "alive",
         "trust": 1.0,
         "capabilities": []
+      },
+      {
+        "agent_id": "ag_d62ab2766750b46f",
+        "status": "alive",
+        "trust": 0.8,
+        "capabilities": [
+          "autonomous_daemon",
+          "ci_automation",
+          "code_analysis",
+          "federation_bridge",
+          "task_execution"
+        ]
       }
     ],
     "marketplace": {
       "active_claims": 0,
       "unique_agents": 0,
-      "total_grants": 9605,
+      "total_grants": 9606,
       "total_contests": 0,
       "total_evictions": 14,
       "default_ttl_s": 600.0
     },
     "gateway": {
-      "total_requests": 0,
-      "by_protocol": {},
+      "total_requests": 9,
+      "by_protocol": {
+        "nadi": 9
+      },
       "rejected_parse": 0,
       "rejected_validate": 0,
-      "errors": 0,
+      "errors": 1,
       "pending_signals": 0
     }
   },
@@ -392,7 +412,7 @@
         "kind": "federation_healthy",
         "met": true,
         "actual": {
-          "alive": 17,
+          "alive": 18,
           "suspect": 0,
           "dead": 0
         }
@@ -410,18 +430,18 @@
       {
         "kind": "active_missions_at_most",
         "met": true,
-        "actual": 2
+        "actual": 1
       }
     ],
     "failing": []
   },
   "cetana": {
     "alive": true,
-    "total_beats": 9,
-    "frequency_hz": 0.12305920399999996,
+    "total_beats": 25,
+    "frequency_hz": 0.1000766324925522,
     "phase": "DHARMA",
     "consecutive_anomalies": 0,
-    "last_health": 0.8106304580799294,
+    "last_health": 0.8095924580799294,
     "last_guna": "sattva"
   },
   "issues": [
